@@ -1,0 +1,4 @@
+/dsenv
+.env
+dist/
+ds_service.egg-info
